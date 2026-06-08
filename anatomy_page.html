@@ -1,0 +1,23 @@
+<html>
+<head>
+
+</head>
+<body>
+    <div id="canvas" style="position: fixed;">
+        <img id="imagem" style="position: absolute; left: 0px; top: 0px;">
+    </div>
+    <div>
+        <div>
+            <button onclick="save();">Save</button>
+        </div>
+        <div id="normal_mode" style="visibility: visible;">
+            <button onclick="edit_mode();">edit</button>
+        </div>
+        <div id="edit_mode" style="visibility: hidden;">
+            <button onclick="normal_mode();">edit</button>
+            <input id="what_write">
+        </div>
+    </div>
+    <script src="load_anatomy_page.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+    "image": "cavalo.webp",
+    "objs": [
+        ["text", 29, 10, "ola"],
+        ["text", 29, 50, "fodase"]
+    ]
+}
