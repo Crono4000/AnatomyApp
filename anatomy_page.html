@@ -3,19 +3,36 @@
 
 </head>
 <body>
-    <div id="canvas" style="position: fixed;">
-        <img id="imagem" style="position: absolute; left: 0px; top: 0px;">
+    <div id="canvas">
+        <img id="imagem" style="position: absolute; top:0px; left: 0px;">
     </div>
-    <div>
+    <div id="bottom_buttons">
         <div>
-            <button onclick="save();">Save</button>
+            <button id="save_button">Save</button>
+            <button onclick="exit_page();">Exit</button>
+            <p id="message"></p>
         </div>
         <div id="normal_mode" style="visibility: visible;">
             <button onclick="edit_mode();">edit</button>
+            <button onclick="quiz_mode();">quiz</button>
         </div>
         <div id="edit_mode" style="visibility: hidden;">
-            <button onclick="normal_mode();">edit</button>
+            <button onclick="normal_mode();">normal</button>
+            <button onclick="quiz_mode();">quiz</button>
             <input id="what_write">
+            <select id="select_type">
+                <option>text</option>
+                <option>line</option>
+                <option>delete</option>
+            </select>
+        </div>
+        <div id="quiz_mode" style="visibility: hidden;">
+            <button onclick="normal_mode();">normal</button>
+            <button onclick="edit_mode();">edit</button>
+            <input id="answer">
+            <button id="answer_button">answer</button>
+            <button id="retry_button">retry</button>
+            <h2 id="points">0</h2>
         </div>
     </div>
     <script src="load_anatomy_page.js"></script>

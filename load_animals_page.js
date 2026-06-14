@@ -7,8 +7,11 @@ try {
         const items = fs.readdirSync('./animais');
 
         for (const item of items) {
-            var ne = document.createElement("button");
+            var ne = document.createElement("a");
             ne.textContent = item;
+            ne.href = "animal_page.html?animal=" + item;
+            ne.classList.add("btn");
+            ne.classList.add("btn-secondary");
 
             animal_place.appendChild(ne);
             animal_place.appendChild(document.createElement("br"));

@@ -9,7 +9,7 @@ function StartApp()
             contextIsolation: false
         }
     })
-    window.loadFile('anatomy_page.html', { query: {animal: "cavalo", file: "teste.json"}})
+    window.loadFile('index.html')
     window.webContents.openDevTools();
 }
 

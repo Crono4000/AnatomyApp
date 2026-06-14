@@ -5,13 +5,39 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "electron ."
+    "start": "electron .",
+    "build": "electron-builder --dir",
+    "build-win": "electron-builder --win --dir",
+    "build-linux": "electron-builder --linux --dir",
+    "build-mac": "electron-builder --mac --dir"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "dependencies": {
+  "dependencies": {},
+  "devDependencies": {
+    "electron-builder": "^26.15.3",
     "electron": "^42.3.3"
+  },
+  "build": {
+    "asar": false,
+    "appId": "com.teunome.app",
+    "productName": "AnatomyFriend",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "linux": {
+      "target": "AppImage"
+    },
+    "mac": {
+      "target": "dmg"
+    }
   }
 }

@@ -1,0 +1,47 @@
+<html>
+<head>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+    <div id="config_place"> </div>
+
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#meuModal">Criar nova config</button>
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#meuModal2">Adicionar imagem</button>
+    <a href="animals.html" type="button" class="btn btn-secondary">Sair</a>
+
+    <div class="modal fade" id="meuModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <h3>Criar config</h3>
+                <form id="my_form">
+                    <label>Nome:</label>
+                    <input type="text" name="name" required>
+
+                    <label>Imagem:</label>
+                    <select id="image_selected" name="image" required>
+                    </select>
+
+                    <button type="submit">Criar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="meuModal2">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <h3>Adicionar Imagem</h3>
+                <form id="my_form2">
+                    <label>Imagem:</label>
+                    <input type="file" name="file" required>
+
+                    <button type="submit">Criar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="animal_page.js"></script>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

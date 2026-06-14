@@ -1,7 +1,1 @@
-{
-    "image": "cavalo.webp",
-    "objs": [
-        ["text", 29, 10, "ola"],
-        ["text", 29, 50, "fodase"]
-    ]
-}
+{"image":"cavalo.webp","objs":[["text",29,10,"ola"],["text",29,50,"fodase"],["text",199,355,"fuck"],["text",234,200,"fuck"],["text",244,149,"fuck"],["text",396,132,"fuck"],["text",415,282,"fuck"],["text",37,218,"mamas"],["line",306,390,312,234],["line",384,390,363,253],["line",496,238,131,313]]}
